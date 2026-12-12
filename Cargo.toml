@@ -1,0 +1,22 @@
+[package]
+name = "proofreader"
+version = "0.1.0"
+edition = "2021"
+description = "文章错别字与病句检测修改软件"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", features = ["json", "gzip"] }
+rfd = "0.15"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+quick-xml = "0.37"
+encoding_rs = "0.8"
+dirs = "6"
+uuid = { version = "1", features = ["v4"] }
+regex = "1"
