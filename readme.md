@@ -1,6 +1,6 @@
 # 文本校对（TextProofreader）
 
-
+<img src="https://github.com/normantest1/TextProofreader/blob/master/jiemian.png" width="50%"></img>
 
 功能：
 
